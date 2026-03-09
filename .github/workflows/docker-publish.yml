@@ -76,7 +76,7 @@ jobs:
             type=raw,value=${{ steps.tag.outputs.value }}
 
       - name: Build and push API image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: ./intaste-api
           file: ./intaste-api/Dockerfile
@@ -140,7 +140,7 @@ jobs:
             type=raw,value=${{ steps.tag.outputs.value }}
 
       - name: Build and push UI image
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: ./intaste-ui
           file: ./intaste-ui/Dockerfile
