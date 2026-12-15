@@ -236,4 +236,3 @@ See [DEVELOPMENT.md](../DEVELOPMENT.md) for development guidelines.
 ## Support
 
 - **Issues**: Report bugs and request features via GitHub Issues
-- **Discussions**: Ask questions and share ideas via GitHub Discussions
