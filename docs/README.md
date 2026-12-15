@@ -164,7 +164,6 @@ Intaste is licensed under the Apache License 2.0. See the LICENSE file in the re
 ## 📞 Support
 
 - **GitHub Issues:** Report bugs and request features
-- **GitHub Discussions:** Community discussions and questions
 - **Documentation:** This comprehensive guide
 
 ---
