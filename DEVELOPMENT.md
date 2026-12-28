@@ -913,7 +913,6 @@ See `.env.example` for complete list. Key variables:
 ## Getting Help
 
 - **Issues**: [GitHub Issues](https://github.com/codelibs/intaste/issues) for bugs and feature requests
-- **Discussions**: [GitHub Discussions](https://github.com/codelibs/intaste/discussions) for questions and ideas
 - **Documentation**: Check [docs/](docs/) for architecture details
 - **Testing**: See [TESTING.md](TESTING.md) for testing questions
 
